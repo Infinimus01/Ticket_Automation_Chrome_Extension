@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Auto Clicker",
+  "version": "1.0",
+  "description": "Automates button click on a specific website",
+  "permissions": [
+    "tabs",
+    "activeTab",
+    "storage",
+    "scripting"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  
+  "action":{
+    "default_popup":"popup.html"
+  },
+  "host_permissions": [
+    "https://www.smartfinancialcentre.net/events/new-years-comedy-jam/tickets/AF044F53-3CB6-44B1-AC94-B5C3F73A7418"
+  ]
+}
+
